@@ -1,0 +1,7 @@
+LicenseRef-Retail-Desk-Demo
+
+You may download, copy and run this sample task, records, reference and
+grader for internal evaluation. No redistribution, resale or model training.
+The private suite is separate.
+
+This does not limit rights granted by the GitHub Terms of Service on GitHub.

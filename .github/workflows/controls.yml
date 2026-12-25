@@ -1,0 +1,30 @@
+name: Harbor controls
+on: workflow_dispatch
+permissions:
+  contents: read
+
+jobs:
+  transfer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Install Harbor
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install -q harbor==0.30.0
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+      - name: Check blank sheet and reference in Docker
+        run: |
+          harbor run -p tasks/retail-transfer -a nop --job-name blank
+          harbor run -p tasks/retail-transfer -a oracle --job-name reference
+          python - <<'PY'
+          from pathlib import Path
+          for job, expected in [("blank", 0), ("reference", 1)]:
+              reward, = Path("jobs", job).glob("*/verifier/reward.txt")
+              actual = float(reward.read_text())
+              print(job, actual)
+              assert actual == expected
+          PY
