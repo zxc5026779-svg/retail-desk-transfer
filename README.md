@@ -36,6 +36,6 @@ Expected rewards are 0 and 1 respectively. The verifier also writes field-level 
 ## Other ways to try it
 
 - [Browser sample and MCP instructions](https://vivid-saddle-hv47.here.now/retail-desk.html#sample). The tools `retail_transfer_task` and `retail_transfer_grade` use the same public exercise.
-- [Private Retail Desk R2 suite](https://vivid-saddle-hv47.here.now/retail-desk.html#terms). The US$495 single-organization license covers separate workflows for cash reconciliation, stock ordering and returns. Review the terms and request purchase details there.
+- [Private Retail Desk R2 suite](https://vivid-saddle-hv47.here.now/retail-desk.html#terms). The US$495 single-organization license covers separate workflows for cash reconciliation, stock ordering and returns. Review the terms above or [buy R2 on Pocketsflow](https://zxc2015.pocketsflow.com/6b2ea36ca8f82971e053e3f9) for a one-time payment. The download is delivered after payment.
 
 Created with AI assistance. The [sample license](LICENSE.txt) permits internal evaluation only. This example cannot measure performance on unseen tasks.
